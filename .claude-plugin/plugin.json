@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "my-stock-team",
+  "displayName": "My Stock Team",
+  "version": "1.0.0",
+  "description": "성장주 관점 멀티 애널리스트 에이전트(펀더멘털·DART / 기술적 / 뉴스·심리 / 리스크 / 품질검증)와 디자인된 PPTX 리포트 스킬·오케스트레이션 커맨드 묶음.",
+  "author": {
+    "name": "Sunwoo Jeong"
+  },
+  "license": "MIT",
+  "keywords": [
+    "stock",
+    "equity-research",
+    "korea",
+    "dart",
+    "pptx",
+    "multi-agent",
+    "growth-investing"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "my-stock-team",
+  "owner": {
+    "name": "Sunwoo Jeong"
+  },
+  "description": "성장주 리서치 멀티 에이전트 + 디자인 PPTX 리포트 플러그인 카탈로그.",
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": "./",
+      "displayName": "My Stock Team",
+      "description": "펀더멘털·기술적·뉴스·리스크·품질검증 5인 애널리스트 + report-pptx 스킬 + stock-research/stock-report 커맨드.",
+      "version": "1.0.0",
+      "category": "research",
+      "keywords": ["stock", "equity-research", "pptx", "korea", "dart"]
+    }
+  ]
+}
